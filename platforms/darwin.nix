@@ -68,6 +68,7 @@
       "signal"
       "steam"
       "1password-cli"
+      "github"
       "copilot-cli"
       "kitty"
       "emacs-plus-app"
