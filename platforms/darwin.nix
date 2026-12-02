@@ -87,6 +87,7 @@
       "zotero"
       "obsidian"
       "claude-code"
+      "utm"
     ];
   };
 
