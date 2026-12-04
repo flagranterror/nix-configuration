@@ -38,6 +38,7 @@
     ];
     brews = [
       "composer"
+      "duckdb"
       "autoconf"
       "automake"
       "bison"
