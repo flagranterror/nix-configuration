@@ -77,7 +77,7 @@
 
 #  services.displayManager.cosmic-greeter.enable = true;
 #  services.desktopManager.cosmic.enable = true;
-  services.xserver.desktopManager.lightdm.enable = true; 
+  services.xserver.displayManager.lightdm.enable = true; 
   services.xserver.desktopManager.xfce.enable = true;
 
   # services.fprintd = {
