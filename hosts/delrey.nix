@@ -75,8 +75,9 @@
   services.tailscale.enable = true; 
 
 
-  services.displayManager.cosmic-greeter.enable = true;
-  services.desktopManager.cosmic.enable = true;
+#  services.displayManager.cosmic-greeter.enable = true;
+#  services.desktopManager.cosmic.enable = true;
+  services.xserver.desktopManager.lightdm.enable = true; 
   services.xserver.desktopManager.xfce.enable = true;
 
   # services.fprintd = {
