@@ -9,7 +9,6 @@
     ripgrep
     jq
     fd
-    mise
     starship
     taskwarrior3
     timewarrior
