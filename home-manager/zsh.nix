@@ -27,8 +27,8 @@
         source ~/.orbstack/shell/init.zsh
       fi
       # enable mise-en-plase
-      if command -v mise &> /dev/null; then
-        eval "$(mise activate zsh)"
+      if [ -f ~/.local/bin/mise ]; then
+        eval "$(~/.local/bin/mise activate zsh)"
       fi
     '';
 
