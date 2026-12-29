@@ -35,6 +35,10 @@
        name = "d12frosted/emacs-plus";
        trusted = true;
       }
+      {
+        name = "docker/tap";
+        trusted = true;
+      }
     ];
     brews = [
       "composer"
@@ -63,6 +67,7 @@
       "libzip"
       "freetype"
       "zlib"
+      "sbx"
     ];
     casks = [
       "orion"
